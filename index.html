@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swathi M | AI & ML Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root { --primary: #0a66c2; --accent: #4f46e5; --dark: #0f172a; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--dark); background: #f8fafc; }
+        
+        .nav-glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .hero { padding: 140px 0 100px; background: radial-gradient(circle at top right, #eef2ff, #ffffff); }
+        
+        /* Interactive Project Cards */
+        .project-card { 
+            border: none; border-radius: 20px; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: white; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        .project-card:hover { transform: translateY(-12px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
+        
+        /* Certification Grid */
+        .cert-item { 
+            background: white; border-radius: 12px; border: 1px solid #e2e8f0;
+            padding: 1.5rem; transition: 0.3s; height: 100%;
+        }
+        .cert-item:hover { border-color: var(--accent); background: #f5f3ff; }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .badge-tech { background: #eff6ff; color: var(--primary); font-weight: 600; border: 1px solid #dbeafe; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top nav-glass py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">SWATHI M.</a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="https://www.linkedin.com/in/swathi-m-3b2408337" target="_blank" class="btn btn-primary rounded-pill px-4 shadow-sm">
+                    <i class="bi bi-linkedin me-2"></i>Connect
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container text-center text-lg-start">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill bg-white text-primary border px-3 py-2 mb-3 shadow-sm">B.Tech AI & ML @ BIT Sathy</span>
+                    <h1 class="display-3 fw-bold mb-4">Innovating the Future of <span class="text-primary">Finance & AI.</span></h1>
+                    <p class="lead text-secondary mb-5">Driven by a passion for Neural Networks and Cloud Infrastructure. Developing intelligent systems that bridge the gap between human language and digital banking.</p>
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+                        <a href="#projects" class="btn btn-dark btn-lg px-4 rounded-3">Explore Work</a>
+                        <a href="https://github.com/swathim0406" target="_blank" class="btn btn-outline-dark btn-lg px-4 rounded-3">GitHub Profile</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                    <img src="" class="img-fluid rounded-4 shadow-lg border border-white border-5" style="max-height: 450px;" alt="Swathi M">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="py-5">
+        <div class="container reveal">
+            <h2 class="fw-bold mb-5 border-start border-primary border-5 ps-3">Featured Projects</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="project-card p-4 border h-100">
+                        <div class="d-flex justify-content-between mb-4">
+                            <i class="bi bi-mic-fill fs-1 text-accent"></i>
+                            <a href="https://admirable-gaufre-9e3574.netlify.app/" target="_blank" class="text-dark"><i class="bi bi-box-arrow-up-right fs-4"></i></a>
+                        </div>
+                        <h4 class="fw-bold">AI Voice Assistant</h4>
+                        <p class="text-secondary small">A specialized banking assistant for financial processes. Integrated voice recognition to handle transactions and account queries securely.</p>
+                        <div class="mt-3">
+                            <span class="badge badge-tech">Web Speech API</span>
+                            <span class="badge badge-tech">NLP</span>
+                            <span class="badge badge-tech">FinTech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="project-card p-4 border h-100">
+                        <div class="d-flex justify-content-between mb-4">
+                            <i class="bi bi-book-half fs-1 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold">AI StudyPal</h4>
+                        <p class="text-secondary small">Developed an NLP-based assistant that automates summarization of academic materials and generates dynamic quizzes for students.</p>
+                        <div class="mt-3">
+                            <span class="badge badge-tech">TensorFlow</span>
+                            <span class="badge badge-tech">PyTorch</span>
+                            <span class="badge badge-tech">NLP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="project-card p-4 border h-100">
+                        <div class="d-flex justify-content-between mb-4">
+                            <i class="bi bi-cpu fs-1 text-success"></i>
+                        </div>
+                        <h4 class="fw-bold">Smart Traffic AI</h4>
+                        <p class="text-secondary small">Predictive urban traffic system that reduced congestion by 15% through real-time lane management and IoT integration.</p>
+                        <div class="mt-3">
+                            <span class="badge badge-tech">IoT</span>
+                            <span class="badge badge-tech">ReactJS</span>
+                            <span class="badge badge-tech">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container reveal">
+            <h2 class="fw-bold mb-5 border-start border-primary border-5 ps-3">Professional Credentials</h2>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="cert-item shadow-sm">
+                        <h6 class="fw-bold text-primary"><i class="bi bi-microsoft me-2"></i>Microsoft</h6>
+                        <ul class="list-unstyled small mt-3">
+                            <li>• Azure Resource Deployment (2025)</li>
+                            <li>• Azure Monitoring Tools (2025)</li>
+                            <li>• Identity, Access & Security (2025)</li>
+                            <li>• Azure Fundamentals (2024)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="cert-item shadow-sm">
+                        <h6 class="fw-bold text-success"><i class="bi bi-google me-2"></i>Google</h6>
+                        <ul class="list-unstyled small mt-3">
+                            <li>• AI Essentials - Coursera (2025)</li>
+                            <li>• Gemini Certified Student (2025)</li>
+                            <li>• Google for Education Partner Certificate</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="cert-item shadow-sm">
+                        <h6 class="fw-bold text-accent"><i class="bi bi-award me-2"></i>Industry Labs</h6>
+                        <ul class="list-unstyled small mt-3">
+                            <li>• ChatGPT for Everyone - GUVI (2025)</li>
+                            <li>• Generative AI SAWIT.AI Program</li>
+                            <li>• Gen AI Bootcamp - IVY Professional</li>
+                            <li>• Startup Stories - THIRAN 2025</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <div class="d-flex justify-content-center gap-4 mb-4 fs-4">
+                <a href="https://www.linkedin.com/in/swathi-m-3b2408337" class="text-white"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/swathim0406" class="text-white"><i class="bi bi-github"></i></a>
+                <a href="mailto:swathim041006@gmail.com" class="text-white"><i class="bi bi-envelope"></i></a>
+            </div>
+           
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Logic
+        const reveal = () => {
+            const reveals = document.querySelectorAll(".reveal");
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) el.classList.add("active");
+            });
+        };
+        window.addEventListener("scroll", reveal);
+        reveal(); // Initial check
+    </script>
+</body>
+</html>
